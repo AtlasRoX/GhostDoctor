@@ -1,0 +1,61 @@
+# --- Python build / cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+.installed.cfg
+MANIFEST
+
+# --- Distribution / packaging ---
+.venv/
+venv/
+env/
+ENV/
+.python-version
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Test / coverage ---
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.cache
+.tox/
+.nox/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- GhostDoctor-specific ---
+# Generated reports written by `ghostdoctor report` at the project root.
+ghostdoctor-report.*
+# Local log / config overrides.
+*.log
+!CHANGELOG.md
+
+# --- puku-cli workspace ---
+# Internal working data for the AI coding assistant. Never commit
+# (contains conversation logs, plan files, and per-project state).
+.puku-cli/

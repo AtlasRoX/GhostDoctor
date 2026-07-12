@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "app": "ghostdoctor",
+    "version": "0.1.0",
+    "generated_at": "2026-07-12T13:03:55+06:00"
+  },
+  "system": {
+    "Operating System": "Windows",
+    "Android Version": "Unknown",
+    "Kernel": "11",
+    "Architecture": "AMD64",
+    "Machine Type": "x86_64",
+    "Python": "3.13.3",
+    "User": "ghotc",
+    "Hostname": "GhostCache",
+    "Working Directory": "A:\\ghostdoctor",
+    "Current Time": "2026-07-12 13:03:52",
+    "Uptime": "Unknown"
+  },
+  "storage": {
+    "total_space": "280.1 GB",
+    "used": "275.3 GB",
+    "free": "4.8 GB",
+    "usage": "98%",
+    "free_pct": "2%",
+    "termux_storage_permission": "Unknown",
+    "warnings": [
+      "Critical: only 2% free disk space."
+    ],
+    "severity": "critical"
+  },
+  "network": {
+    "internet": "OK",
+    "dns": "OK",
+    "latency_ms": "496",
+    "status": "Online",
+    "warnings": [],
+    "severity": "ok"
+  },
+  "packages": {
+    "pkg_status": "Missing",
+    "pkg_path": "Unknown",
+    "apt_status": "Missing",
+    "apt_path": "Unknown",
+    "installed_count": "Unknown",
+    "upgradeable_count": "Unknown",
+    "warnings": [
+      "pkg is not available; package inspection will be limited.",
+      "apt is not available; package inspection will be limited."
+    ],
+    "severity": "critical"
+  },
+  "python": {
+    "python_status": "Available",
+    "version": "3.13.3",
+    "executable": "C:\\Python313\\python.exe",
+    "pip_status": "Available",
+    "pip_version": "26.1.1",
+    "venv_status": "Available",
+    "virtual_env": "None",
+    "site_packages": "C:\\Python313\\Lib\\site-packages",
+    "architecture": "AMD64",
+    "warnings": [],
+    "severity": "ok"
+  },
+  "node": {
+    "node_status": "Available",
+    "node_path": "C:\\Program Files\\nodejs\\node.EXE",
+    "node_version": "22.16.0",
+    "npm_status": "Available",
+    "npm_path": "C:\\Program Files\\nodejs\\npm.CMD",
+    "npm_version": "10.9.2",
+    "npx_status": "Available",
+    "npx_path": "C:\\Program Files\\nodejs\\npx.CMD",
+    "npx_version": "10.9.2",
+    "pnpm_status": "Available",
+    "pnpm_path": "C:\\Users\\ghotc\\AppData\\Roaming\\npm\\pnpm.CMD",
+    "pnpm_version": "11.9.0",
+    "yarn_status": "Missing",
+    "yarn_path": "Unknown",
+    "yarn_version": "Unknown",
+    "bun_status": "Missing",
+    "bun_path": "Unknown",
+    "bun_version": "Unknown",
+    "warnings": [],
+    "severity": "ok"
+  },
+  "git": {
+    "git_status": "Available",
+    "version": "2.49.0",
+    "executable": "C:\\Program Files\\Git\\mingw64\\bin\\git.EXE",
+    "user_name": "AtlasRoX",
+    "user_email": "abdurrah.fahad@gmail.com",
+    "ssh_key": "Not Found",
+    "global_config": "Exists",
+    "warnings": [
+      "No SSH public key found in ~/.ssh (looked for id_ed25519.pub, id_rsa.pub)."
+    ],
+    "severity": "warning"
+  },
+  "health_score": {
+    "score": 68,
+    "max_score": 100,
+    "status": "Fair",
+    "categories": [
+      {
+        "name": "System",
+        "weight": 15,
+        "severity": "ok",
+        "earned": 15,
+        "penalty": 0,
+        "recommendations": [
+          "Run inside Termux to surface Android version metadata.",
+          "Uptime unavailable; Linux-only probe (expected on non-Linux hosts)."
+        ]
+      },
+      {
+        "name": "Storage",
+        "weight": 15,
+        "severity": "critical",
+        "earned": 0,
+        "penalty": 15,
+        "recommendations": [
+          "Free some storage -- disk is critically full."
+        ]
+      },
+      {
+        "name": "Network",
+        "weight": 20,
+        "severity": "ok",
+        "earned": 20,
+        "penalty": 0,
+        "recommendations": []
+      },
+      {
+        "name": "Packages",
+        "weight": 15,
+        "severity": "critical",
+        "earned": 0,
+        "penalty": 15,
+        "recommendations": [
+          "Install pkg to enable Termux package management.",
+          "Install apt to enable Debian package management."
+        ]
+      },
+      {
+        "name": "Python",
+        "weight": 15,
+        "severity": "ok",
+        "earned": 15,
+        "penalty": 0,
+        "recommendations": []
+      },
+      {
+        "name": "Node",
+        "weight": 10,
+        "severity": "ok",
+        "earned": 10,
+        "penalty": 0,
+        "recommendations": [
+          "Install yarn if you prefer it as a package manager."
+        ]
+      },
+      {
+        "name": "Git",
+        "weight": 10,
+        "severity": "warning",
+        "earned": 8,
+        "penalty": 2,
+        "recommendations": [
+          "Generate an SSH key (ssh-keygen -t ed25519) for Git remotes."
+        ]
+      }
+    ],
+    "recommendations": [
+      "Run inside Termux to surface Android version metadata.",
+      "Uptime unavailable; Linux-only probe (expected on non-Linux hosts).",
+      "Free some storage -- disk is critically full.",
+      "Install pkg to enable Termux package management.",
+      "Install apt to enable Debian package management.",
+      "Install yarn if you prefer it as a package manager.",
+      "Generate an SSH key (ssh-keygen -t ed25519) for Git remotes."
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+Current Configuration ──────────────────────────────────────────────────────────────────────────────────────────────────
+ Setting             Current  Default  Type                       Description                                           
+ show_banner         true     true     bool                       Print the GhostDoctor banner on launch.               
+ color_output        true     true     bool                       Use Rich colors and styling in terminal output.       
+ timeout_seconds     30 s     30 s     int (1..600)               Default subprocess timeout in seconds (1..600).       
+ report_format       both     both     enum (markdown|json|both)  Format used by `ghostdoctor report`                   
+                                                                  (markdown|json|both).                                 
+ auto_check_updates  false    false    bool                       Check for new GhostDoctor releases on launch.         
+
+╭─────────────────────────── ℹ Info ───────────────────────────╮
+│  Config file:                                                │
+│  C:\Users\ghotc\AppData\Local\GhostDoctor\config.json        │
+│  Run "ghostdoctor config path" to copy the exact path.       │
+╰──────────────────────────────────────────────────────────────╯

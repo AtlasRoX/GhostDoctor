@@ -1,0 +1,54 @@
+Application Logs ───────────────────────────────────────────────────────────────────────────────────────────────────────
+╭─────────────────────────── ℹ Info ───────────────────────────╮
+│  Log directory:                                              │
+│  C:\Users\ghotc\AppData\Local\GhostDoctor\logs               │
+│  Current file:                                               │
+│  C:\Users\ghotc\AppData\Local\GhostDoctor\logs\ghostdoctor.  │
+│  log                                                         │
+╰──────────────────────────────────────────────────────────────╯
+
+Last 20 Entries ────────────────────────────────────────────────────────────────────────────────────────────────────────
+ Time                 Level  Message                                                                                    
+ 2026-07-12 00:29:56  INFO   ghostdoctor.main_callback startup version=0.1.0 argv=['main.py', 'check']                  
+ 2026-07-12 00:30:04  INFO   ghostdoctor.main_callback startup version=0.1.0 argv=['main.py', 'config', 'show']         
+ 2026-07-12 00:30:05  INFO   ghostdoctor.main_callback startup version=0.1.0 argv=['main.py', 'logs']                   
+ 2026-07-12 00:30:06  INFO   ghostdoctor.main_callback startup version=0.1.0 argv=['main.py', 'report']                 
+ 2026-07-12 01:33:35  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['C:\\Users\\ghotc\\AppData\\Roaming\\Python\\Python313\\Scripts\\ghostdoctor',       
+                             'check']                                                                                   
+ 2026-07-12 01:33:40  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['C:\\Users\\ghotc\\AppData\\Roaming\\Python\\Python313\\Scripts\\ghostdoctor',       
+                             'config', 'show']                                                                          
+ 2026-07-12 01:33:41  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['C:\\Users\\ghotc\\AppData\\Roaming\\Python\\Python313\\Scripts\\ghostdoctor',       
+                             'logs']                                                                                    
+ 2026-07-12 10:38:53  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['C:\\Users\\ghotc\\AppData\\Roaming\\Python\\Python313\\site-packages\\ghostdoctor\\ 
+                             __main__.py', 'check']                                                                     
+ 2026-07-12 10:39:09  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['C:\\Users\\ghotc\\AppData\\Roaming\\Python\\Python313\\site-packages\\ghostdoctor\\ 
+                             __main__.py', 'report', '--output', 'reports-test']                                        
+ 2026-07-12 11:05:38  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['A:\\ghostdoctor\\src\\ghostdoctor\\__main__.py', 'report', '--output',              
+                             'reports-test']                                                                            
+ 2026-07-12 11:05:54  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['A:\\ghostdoctor\\src\\ghostdoctor\\__main__.py', 'version']                         
+ 2026-07-12 11:06:03  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['A:\\ghostdoctor\\src\\ghostdoctor\\__main__.py', 'version']                         
+ 2026-07-12 11:06:10  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['A:\\ghostdoctor\\src\\ghostdoctor\\__main__.py', 'version']                         
+ 2026-07-12 11:06:43  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['A:\\ghostdoctor\\src\\ghostdoctor\\__main__.py', 'version']                         
+ 2026-07-12 11:06:51  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['A:\\ghostdoctor\\src\\ghostdoctor\\__main__.py', 'help']                            
+ 2026-07-12 11:06:56  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['A:\\ghostdoctor\\src\\ghostdoctor\\__main__.py', 'config', 'show']                  
+ 2026-07-12 11:07:09  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['A:\\ghostdoctor\\src\\ghostdoctor\\__main__.py', 'logs']                            
+ 2026-07-12 11:07:20  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['A:\\ghostdoctor\\src\\ghostdoctor\\__main__.py', 'doctor']                          
+ 2026-07-12 11:12:34  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['A:\\ghostdoctor\\src\\ghostdoctor\\__main__.py', 'fix', '--help']                   
+ 2026-07-12 11:36:58  INFO   ghostdoctor.main_callback startup version=0.1.0                                            
+                             argv=['C:\\Users\\ghotc\\AppData\\Roaming\\Python\\Python313\\Scripts\\ghostdoctor',       
+                             'check']                                                                                   

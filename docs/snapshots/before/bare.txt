@@ -1,0 +1,9 @@
+╭──────────────────────── Ghostdoctor ─────────────────────────╮
+│  🩺 GhostDoctor                                              │
+│  Lightweight Health Checker for Termux                       │
+│                                                              │
+│  Version: 0.1.0                                              │
+│                                                              │
+│  Run "ghostdoctor check" to start.                           │
+╰──────────────────────────────────────────────────────────────╯
+ghostdoctor v0.1.0

@@ -1,0 +1,190 @@
+GhostDoctor ────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Running checks...
+
+╭──────────────────────────────────────────────────── Health Score ────────────────────────────────────────────────────╮
+│  68 / 100   Fair                                                                                                     │
+│                                                                                                                      │
+│   System    ✔                                                                                                        │
+│   Storage   ✖                                                                                                        │
+│   Network   ✔                                                                                                        │
+│   Packages  ✖                                                                                                        │
+│   Python    ✔                                                                                                        │
+│   Node      ✔                                                                                                        │
+│   Git       ⚠                                                                                                        │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+System Information ─────────────────────────────────────────────────────────────────────────────────────────────────────
+╭───────────────────────────────────────────────── System Information ─────────────────────────────────────────────────╮
+│   ✔  Operating System   Windows                                                                                      │
+│   ✖  Android Version    Unknown                                                                                      │
+│   ✔  Kernel             11                                                                                           │
+│   ✔  Architecture       AMD64                                                                                        │
+│   ✔  Machine Type       x86_64                                                                                       │
+│   ✔  Python             3.13.3                                                                                       │
+│   ✔  User               ghotc                                                                                        │
+│   ✔  Hostname           GhostCache                                                                                   │
+│   ✔  Working Directory  A:\ghostdoctor                                                                               │
+│   ✔  Current Time       2026-07-12 13:03:49                                                                          │
+│   ✖  Uptime             Unknown                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Storage Health ─────────────────────────────────────────────────────────────────────────────────────────────────────────
+╭─────────────────────────────────────────────────── Storage Health ───────────────────────────────────────────────────╮
+│   ✔  Total Space                280.1 GB                                                                             │
+│                                 Total size of the storage volume in human-readable units.                            │
+│   ✔  Used                       275.3 GB                                                                             │
+│                                 Space currently consumed by files.                                                   │
+│   ✔  Free                       4.8 GB                                                                               │
+│                                 Space still available for new files.                                                 │
+│   ✔  Usage                      98%                                                                                  │
+│                                 Percentage of storage currently in use.                                              │
+│   ✔  Free %                     2%                                                                                   │
+│                                 Percentage of disk currently free. Below 10% is low; below 5% is critical.           │
+│   ✖  Termux Storage Permission  Unknown                                                                              │
+│                                 Whether Termux has been granted access to /storage/emulated/0 via                    │
+│                                 `termux-setup-storage`.                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────── ✖ Critical ─────────────────────────────────────────────────────╮
+│  Critical: only 2% free disk space.                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Network Health ─────────────────────────────────────────────────────────────────────────────────────────────────────────
+╭─────────────────────────────────────────────────── Network Health ───────────────────────────────────────────────────╮
+│   ✔  Internet      OK                                                                                                │
+│                    Whether the device can reach the public internet. `Available` = reachable; `Unavailable` =        │
+│                    offline.                                                                                          │
+│   ✔  DNS           OK                                                                                                │
+│                    Whether DNS name resolution works. `Available` = hostnames resolve; `Unavailable` = no working    │
+│                    resolver.                                                                                         │
+│   ✔  Latency (ms)  432                                                                                               │
+│                    Round-trip time to the GhostDoctor probe host, in milliseconds. Lower is better; very high        │
+│                    values indicate a slow link.                                                                      │
+│   ✔  Status        Online                                                                                            │
+│                    Overall network state derived from internet + DNS + latency.                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Package Manager ────────────────────────────────────────────────────────────────────────────────────────────────────────
+╭────────────────────────────────────────────────── Package Manager ───────────────────────────────────────────────────╮
+│   ✔  pkg                   Missing                                                                                   │
+│                            Whether the Termux `pkg` package manager is installed.                                    │
+│   ✖  pkg Path              Unknown                                                                                   │
+│                            Filesystem path to the `pkg` binary.                                                      │
+│   ✔  apt                   Missing                                                                                   │
+│                            Whether `apt` is installed (used inside Termux-Proot).                                    │
+│   ✖  apt Path              Unknown                                                                                   │
+│                            Filesystem path to the `apt` binary.                                                      │
+│   ✖  Installed Packages    Unknown                                                                                   │
+│                            Number of packages currently installed on the system.                                     │
+│   ✖  Upgradeable Packages  Unknown                                                                                   │
+│                            Number of installed packages that have a newer version available. Run `pkg upgrade` to    │
+│                            apply them.                                                                               │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────── ✖ Critical ─────────────────────────────────────────────────────╮
+│  pkg is not available; package inspection will be limited.                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────── ✖ Critical ─────────────────────────────────────────────────────╮
+│  apt is not available; package inspection will be limited.                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Python Environment ─────────────────────────────────────────────────────────────────────────────────────────────────────
+╭───────────────────────────────────────────────── Python Environment ─────────────────────────────────────────────────╮
+│   ✔  Python               Available                                                                                  │
+│                           Whether a working Python interpreter is on PATH.                                           │
+│   ✔  Version              3.13.3                                                                                     │
+│                           Reported Python version, e.g. `3.12.4`.                                                    │
+│   ✔  Executable           C:\Python313\python.exe                                                                    │
+│                           Absolute path to the Python binary.                                                        │
+│   ✔  pip                  Available                                                                                  │
+│                           Whether `pip` is installed for the active Python.                                          │
+│   ✔  pip Version          26.1.1                                                                                     │
+│                           Reported pip version.                                                                      │
+│   ✔  venv                 Available                                                                                  │
+│                           Whether the Python environment is isolated (venv/conda) or a system-wide install.          │
+│   ✔  Virtual Environment  None                                                                                       │
+│                           Path of the active virtual environment, if any.                                            │
+│   ✔  Site Packages        C:\Python313\Lib\site-packages                                                             │
+│                           Path where third-party packages are installed.                                             │
+│   ✔  Architecture         AMD64                                                                                      │
+│                           CPU architecture the Python binary was built for (e.g. `aarch64`, `x86_64`).               │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Node.js Environment ────────────────────────────────────────────────────────────────────────────────────────────────────
+╭──────────────────────────────────────────────── Node.js Environment ─────────────────────────────────────────────────╮
+│   ✔  node          Available                                                                                         │
+│                    Whether the Node.js runtime is installed.                                                         │
+│   ✔  node Path     C:\Program Files\nodejs\node.EXE                                                                  │
+│                    Absolute path to the `node` binary.                                                               │
+│   ✔  node Version  22.16.0                                                                                           │
+│                    Reported Node.js version.                                                                         │
+│   ✔  npm           Available                                                                                         │
+│                    Whether the npm package manager is installed.                                                     │
+│   ✔  npm Path      C:\Program Files\nodejs\npm.CMD                                                                   │
+│                    Absolute path to the `npm` binary.                                                                │
+│   ✔  npm Version   10.9.2                                                                                            │
+│                    Reported npm version.                                                                             │
+│   ✔  npx           Available                                                                                         │
+│                    Whether `npx` (the package runner) is installed.                                                  │
+│   ✔  npx Path      C:\Program Files\nodejs\npx.CMD                                                                   │
+│                    Absolute path to the `npx` binary.                                                                │
+│   ✔  npx Version   10.9.2                                                                                            │
+│                    Reported npx version.                                                                             │
+│   ✔  pnpm          Available                                                                                         │
+│                    Whether the pnpm package manager is installed.                                                    │
+│   ✔  pnpm Path     C:\Users\ghotc\AppData\Roaming\npm\pnpm.CMD                                                       │
+│                    Absolute path to the `pnpm` binary.                                                               │
+│   ✔  pnpm Version  11.9.0                                                                                            │
+│                    Reported pnpm version.                                                                            │
+│   ✔  yarn          Missing                                                                                           │
+│                    Whether the yarn package manager is installed.                                                    │
+│   ✖  yarn Path     Unknown                                                                                           │
+│                    Absolute path to the `yarn` binary.                                                               │
+│   ✖  yarn Version  Unknown                                                                                           │
+│                    Reported yarn version.                                                                            │
+│   ✔  bun           Missing                                                                                           │
+│                    Whether the Bun runtime is installed.                                                             │
+│   ✖  bun Path      Unknown                                                                                           │
+│                    Absolute path to the `bun` binary.                                                                │
+│   ✖  bun Version   Unknown                                                                                           │
+│                    Reported Bun version.                                                                             │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Git Environment ────────────────────────────────────────────────────────────────────────────────────────────────────────
+╭────────────────────────────────────────────────── Git Environment ───────────────────────────────────────────────────╮
+│   ✔  Git            Available                                                                                        │
+│                     Whether the `git` CLI is installed.                                                              │
+│   ✔  Version        2.49.0                                                                                           │
+│                     Reported git version.                                                                            │
+│   ✔  Executable     C:\Program Files\Git\mingw64\bin\git.EXE                                                         │
+│                     Absolute path to the `git` binary.                                                               │
+│   ✔  User Name      AtlasRoX                                                                                         │
+│                     Your globally-configured git `user.name`. Required to commit; set with `git config --global      │
+│                     user.name "Your Name"`.                                                                          │
+│   ✔  User Email     abdurrah.fahad@gmail.com                                                                         │
+│                     Your globally-configured git `user.email`. Required to commit; set with `git config --global     │
+│                     user.email "you@example.com"`.                                                                   │
+│   ✔  SSH Key        Not Found                                                                                        │
+│                     Public SSH key on disk (used to authenticate to GitHub / GitLab over SSH). `Not Found` means     │
+│                     no key was discovered in ~/.ssh.                                                                 │
+│   ✔  Global Config  Exists                                                                                           │
+│                     Whether a `~/.gitconfig` file exists. Holds your global git settings; safe to delete to reset    │
+│                     git.                                                                                             │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────── ⚠ Warning ──────────────────────────────────────────────────────╮
+│  No SSH public key found in ~/.ssh (looked for id_ed25519.pub, id_rsa.pub).                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+✔ System
+✖ Storage
+✔ Network
+✖ Packages
+✔ Python
+✔ Node
+⚠ Git
+
+Finished in 3.38s
+
+Health Score ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+68 / 100    Fair
+
+Recommendations
+• Run inside Termux to surface Android version metadata.
+• Uptime unavailable; Linux-only probe (expected on non-Linux hosts).
+• Free some storage -- disk is critically full.
+• Install pkg to enable Termux package management.
+• Install apt to enable Debian package management.
+• Install yarn if you prefer it as a package manager.
+• Generate an SSH key (ssh-keygen -t ed25519) for Git remotes.

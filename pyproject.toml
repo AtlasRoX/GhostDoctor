@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ghostdoctor"
+version = "0.1.0"
+description = "A lightweight health-check utility for Termux."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "GhostDoctor Team" },
+]
+keywords = ["termux", "cli", "diagnostics", "health-check"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Monitoring",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "typer>=0.12.0",
+    "rich>=13.7.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/ghostdoctor/ghostdoctor"
+Issues = "https://github.com/ghostdoctor/ghostdoctor/issues"
+Changelog = "https://github.com/ghostdoctor/ghostdoctor/blob/main/CHANGELOG.md"
+
+[project.scripts]
+ghostdoctor = "ghostdoctor.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ghostdoctor = ["py.typed"]

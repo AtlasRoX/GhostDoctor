@@ -1,0 +1,4 @@
+╭───────────────────────── ✔ Success ──────────────────────────╮
+│  Doctor command is ready.                                    │
+│  Full diagnostics will be implemented in a later part.       │
+╰──────────────────────────────────────────────────────────────╯

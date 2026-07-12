@@ -1,0 +1,11 @@
+# Test-only dependencies. Install with:
+#
+#     pip install -r requirements-dev.txt
+#
+# and run the suite with:
+#
+#     pytest
+#
+# The CLI's runtime deps (typer, rich) live in requirements.txt.
+pytest>=8.0
+pytest-cov>=4.1

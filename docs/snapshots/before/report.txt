@@ -1,0 +1,19 @@
+Report Generator ───────────────────────────────────────────────────────────────────────────────────────────────────────
+Collecting checks and writing files...
+Report Summary ─────────────────────────────────────────────────────────────────────────────────────────────────────────
+╭──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+│   Target directory  A:\ghostdoctor\docs\snapshots\scripts\_tmp_before                                                │
+│   Generated at      2026-07-12T12:41:26+06:00                                                                        │
+│   Overall status    ok  (Both files written successfully.)                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+Files
+  ✓ Markdown
+      path:  A:\ghostdoctor\docs\snapshots\scripts\_tmp_before\ghostdoctor-report.md
+      status: written
+  ✓ JSON
+      path:  A:\ghostdoctor\docs\snapshots\scripts\_tmp_before\ghostdoctor-report.json
+      status: written
+
+
+Finished in 3.41s

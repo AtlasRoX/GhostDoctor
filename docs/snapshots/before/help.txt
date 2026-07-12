@@ -1,0 +1,4 @@
+╭─────────────────────────── ℹ Info ───────────────────────────╮
+│  Tip: pass --help to any command for details,                │
+│  or just run "ghostdoctor" for the main banner.              │
+╰──────────────────────────────────────────────────────────────╯

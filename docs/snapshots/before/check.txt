@@ -1,0 +1,119 @@
+GhostDoctor ────────────────────────────────────────────────────────────────────────────────────────────────────────────
+Running checks...
+
+System Information ─────────────────────────────────────────────────────────────────────────────────────────────────────
+╭───────────────────────────────────────────────── System Information ─────────────────────────────────────────────────╮
+│   ✓  Operating System   Windows                                                                                      │
+│   ✖  Android Version    Unknown                                                                                      │
+│   ✓  Kernel             11                                                                                           │
+│   ✓  Architecture       AMD64                                                                                        │
+│   ✓  Machine Type       x86_64                                                                                       │
+│   ✓  Python             3.13.3                                                                                       │
+│   ✓  User               ghotc                                                                                        │
+│   ✓  Hostname           GhostCache                                                                                   │
+│   ✓  Working Directory  A:\ghostdoctor                                                                               │
+│   ✓  Current Time       2026-07-12 12:41:23                                                                          │
+│   ✖  Uptime             Unknown                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Storage Health ─────────────────────────────────────────────────────────────────────────────────────────────────────────
+╭─────────────────────────────────────────────────── Storage Health ───────────────────────────────────────────────────╮
+│   ✓  Total Space                280.1 GB                                                                             │
+│   ✓  Used                       268.1 GB                                                                             │
+│   ✓  Free                       11.9 GB                                                                              │
+│   ✓  Usage                      96%                                                                                  │
+│   ✓  Free %                     4%                                                                                   │
+│   ✖  Termux Storage Permission  Unknown                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────── ! Critical ─────────────────────────────────────────────────────╮
+│  Critical: only 4% free disk space.                                                                                  │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Network Health ─────────────────────────────────────────────────────────────────────────────────────────────────────────
+╭─────────────────────────────────────────────────── Network Health ───────────────────────────────────────────────────╮
+│   ✓  Internet      OK                                                                                                │
+│   ✓  DNS           OK                                                                                                │
+│   ✓  Latency (ms)  319                                                                                               │
+│   ✓  Status        Online                                                                                            │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Package Manager ────────────────────────────────────────────────────────────────────────────────────────────────────────
+╭────────────────────────────────────────────────── Package Manager ───────────────────────────────────────────────────╮
+│   ✓  pkg                   Missing                                                                                   │
+│   ✖  pkg Path              Unknown                                                                                   │
+│   ✓  apt                   Missing                                                                                   │
+│   ✖  apt Path              Unknown                                                                                   │
+│   ✖  Installed Packages    Unknown                                                                                   │
+│   ✖  Upgradeable Packages  Unknown                                                                                   │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────── ! Critical ─────────────────────────────────────────────────────╮
+│  pkg is not available; package inspection will be limited.                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────── ! Critical ─────────────────────────────────────────────────────╮
+│  apt is not available; package inspection will be limited.                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Python Environment ─────────────────────────────────────────────────────────────────────────────────────────────────────
+╭───────────────────────────────────────────────── Python Environment ─────────────────────────────────────────────────╮
+│   ✓  Python               Available                                                                                  │
+│   ✓  Version              3.13.3                                                                                     │
+│   ✓  Executable           C:\Python313\python.exe                                                                    │
+│   ✓  pip                  Available                                                                                  │
+│   ✓  pip Version          26.1.1                                                                                     │
+│   ✓  venv                 Available                                                                                  │
+│   ✓  Virtual Environment  None                                                                                       │
+│   ✓  Site Packages        C:\Python313\Lib\site-packages                                                             │
+│   ✓  Architecture         AMD64                                                                                      │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Node.js Environment ────────────────────────────────────────────────────────────────────────────────────────────────────
+╭──────────────────────────────────────────────── Node.js Environment ─────────────────────────────────────────────────╮
+│   ✓  node          Available                                                                                         │
+│   ✓  node Path     C:\Program Files\nodejs\node.EXE                                                                  │
+│   ✓  node Version  22.16.0                                                                                           │
+│   ✓  npm           Available                                                                                         │
+│   ✓  npm Path      C:\Program Files\nodejs\npm.CMD                                                                   │
+│   ✓  npm Version   10.9.2                                                                                            │
+│   ✓  npx           Available                                                                                         │
+│   ✓  npx Path      C:\Program Files\nodejs\npx.CMD                                                                   │
+│   ✓  npx Version   10.9.2                                                                                            │
+│   ✓  pnpm          Available                                                                                         │
+│   ✓  pnpm Path     C:\Users\ghotc\AppData\Roaming\npm\pnpm.CMD                                                       │
+│   ✓  pnpm Version  11.9.0                                                                                            │
+│   ✓  yarn          Missing                                                                                           │
+│   ✖  yarn Path     Unknown                                                                                           │
+│   ✖  yarn Version  Unknown                                                                                           │
+│   ✓  bun           Missing                                                                                           │
+│   ✖  bun Path      Unknown                                                                                           │
+│   ✖  bun Version   Unknown                                                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+Git Environment ────────────────────────────────────────────────────────────────────────────────────────────────────────
+╭────────────────────────────────────────────────── Git Environment ───────────────────────────────────────────────────╮
+│   ✓  Git            Available                                                                                        │
+│   ✓  Version        2.49.0                                                                                           │
+│   ✓  Executable     C:\Program Files\Git\mingw64\bin\git.EXE                                                         │
+│   ✓  User Name      AtlasRoX                                                                                         │
+│   ✓  User Email     abdurrah.fahad@gmail.com                                                                         │
+│   ✓  SSH Key        Not Found                                                                                        │
+│   ✓  Global Config  Exists                                                                                           │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+╭───────────────────────────────────────────────────── ⚠ Warning ──────────────────────────────────────────────────────╮
+│  No SSH public key found in ~/.ssh (looked for id_ed25519.pub, id_rsa.pub).                                          │
+╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+
+✔ System
+✖ Storage
+✔ Network
+✖ Packages
+✔ Python
+✔ Node
+⚠ Git
+
+Finished in 3.50s
+
+Health Score ───────────────────────────────────────────────────────────────────────────────────────────────────────────
+68 / 100    Fair
+
+Recommendations
+• Run inside Termux to surface Android version metadata.
+• Uptime unavailable; Linux-only probe (expected on non-Linux hosts).
+• Free some storage -- disk is critically full.
+• Install pkg to enable Termux package management.
+• Install apt to enable Debian package management.
+• Install yarn if you prefer it as a package manager.
+• Generate an SSH key (ssh-keygen -t ed25519) for Git remotes.
